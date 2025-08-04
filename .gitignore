@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Django specific
+*.log
+*.pot
+*.sql
+*.sqlite3
+/media/
+/static/
+
+# Virtual environment
+/venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Django secret key (crucial!)
+# To use this, you'd move your SECRET_KEY to a separate file, which is a best practice.
+# We will not do that for this simple guide, so just remember not to put your real key on GitHub.
+# However, it's a good habit to have this in your .gitignore.
+# secrets.py
